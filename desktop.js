@@ -1,4 +1,4 @@
-// shared behavior for the desktop-style pages (index, astrophysics, misc, philosophy)
+// shared behavior for the desktop-style pages (index, astrophysics, misc)
 
 // icon drawings, added to the page so <use href="#i-..."> can find them
 document.body.insertAdjacentHTML('beforeend', `
